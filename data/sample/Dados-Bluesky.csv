@@ -1,51 +1,25 @@
-palavra_busca,autor,nome_autor,data,texto,curtidas,reposts,respostas,link
-educacao,,,,,0,0,0,
-educacao,,,,,0,0,0,
-educacao,,,,,0,0,0,
-educacao,,,,,0,0,0,
-educacao,,,,,0,0,0,
-escola,,,,,0,0,0,
-escola,,,,,0,0,0,
-escola,,,,,0,0,0,
-escola,,,,,0,0,0,
-escola,,,,,0,0,0,
-midias sociais,,,,,0,0,0,
-midias sociais,,,,,0,0,0,
-midias sociais,,,,,0,0,0,
-midias sociais,,,,,0,0,0,
-midias sociais,,,,,0,0,0,
-redes sociais,,,,,0,0,0,
-redes sociais,,,,,0,0,0,
-redes sociais,,,,,0,0,0,
-redes sociais,,,,,0,0,0,
-redes sociais,,,,,0,0,0,
-sala de aula,,,,,0,0,0,
-sala de aula,,,,,0,0,0,
-sala de aula,,,,,0,0,0,
-sala de aula,,,,,0,0,0,
-sala de aula,,,,,0,0,0,
-professor,,,,,0,0,0,
-professor,,,,,0,0,0,
-professor,,,,,0,0,0,
-professor,,,,,0,0,0,
-professor,,,,,0,0,0,
-aluno,,,,,0,0,0,
-aluno,,,,,0,0,0,
-aluno,,,,,0,0,0,
-aluno,,,,,0,0,0,
-aluno,,,,,0,0,0,
-aprendizagem,,,,,0,0,0,
-aprendizagem,,,,,0,0,0,
-aprendizagem,,,,,0,0,0,
-aprendizagem,,,,,0,0,0,
-aprendizagem,,,,,0,0,0,
-colegio,,,,,0,0,0,
-colegio,,,,,0,0,0,
-colegio,,,,,0,0,0,
-colegio,,,,,0,0,0,
-colegio,,,,,0,0,0,
-Goiania,,,,,0,0,0,
-Goiania,,,,,0,0,0,
-Goiania,,,,,0,0,0,
-Goiania,,,,,0,0,0,
-Goiania,,,,,0,0,0,
+palavra_busca,palavra,nome_autor,data,texto,curtidas,reposts,respostas,link
+educacao,educacao,escola.publica,2026-05-10,A educacao transforma vidas e abre portas para o futuro.,12,3,2,https://bsky.app
+educacao,educacao,professor.exemplo,2026-05-11,Professor valorizado faz diferenca na educacao dos alunos.,20,5,4,https://bsky.app
+educacao,educacao,familia.escola,2026-05-12,Dinamarca proibe celular na escola e melhora a atencao.,35,10,8,https://bsky.app
+escola,escola,escola.publica,2026-05-10,A escola e a familia juntas formam o aluno.,18,4,3,https://bsky.app
+escola,escola,colegio.exemplo,2026-05-11,Sala de aula interativa aumenta a participacao dos alunos.,25,6,5,https://bsky.app
+escola,escola,aprender.juntos,2026-05-12,Escola que acolhe ensina melhor.,15,2,2,https://bsky.app
+familia,familia,familia.escola,2026-05-10,Familia e base da educacao e dos valores.,30,8,6,https://bsky.app
+familia,familia,mae.educadora,2026-05-11,"Quando familia participa, o aluno aprende mais.",22,5,4,https://bsky.app
+familia,familia,valores.familia,2026-05-12,Dialogo em casa fortalece a aprendizagem na escola.,17,3,2,https://bsky.app
+fe,fe,fe.valores,2026-05-10,Fe e valores guiam a formacao do carater.,28,7,5,https://bsky.app
+fe,fe,colegio.crista,2026-05-11,"Educacao com fe, acolhimento e respeito.",19,4,3,https://bsky.app
+fe,fe,familia.crista,2026-05-12,A fe da familia apoia a vida escolar.,14,2,1,https://bsky.app
+ensino,ensino,professor.exemplo,2026-05-10,Ensino com acolhimento gera melhores resultados.,24,6,4,https://bsky.app
+ensino,ensino,escola.publica,2026-05-11,Ensino medio precisa de pratica e escuta.,16,3,2,https://bsky.app
+ensino,ensino,aprender.juntos,2026-05-12,"Bom ensino une conteudo, afeto e disciplina.",21,5,3,https://bsky.app
+colegio,colegio,colegio.exemplo,2026-05-10,Colegio que acolhe e ensina com valores.,32,9,6,https://bsky.app
+colegio,colegio,escola.publica,2026-05-11,Colegio e comunidade: juntos pela educacao.,18,4,2,https://bsky.app
+colegio,colegio,familia.escola,2026-05-12,Colegio forte tem familia presente.,26,7,5,https://bsky.app
+valores,valores,valores.familia,2026-05-10,"Valores que educam: respeito, honestidade e empatia.",29,8,5,https://bsky.app
+valores,valores,fe.valores,2026-05-11,Ensinar valores e tao importante quanto ensinar conteudo.,23,5,4,https://bsky.app
+valores,valores,mae.educadora,2026-05-12,Valores aprendidos em casa aparecem na escola.,15,3,2,https://bsky.app
+aprendizagem,aprendizagem,aprender.juntos,2026-05-10,Aprendizagem com sentido fica para a vida.,27,6,4,https://bsky.app
+aprendizagem,aprendizagem,professor.exemplo,2026-05-11,Aprendizagem ativa deixa o aluno protagonista.,20,4,3,https://bsky.app
+aprendizagem,aprendizagem,escola.publica,2026-05-12,Cada aluno tem seu ritmo de aprendizagem.,19,4,2,https://bsky.app
